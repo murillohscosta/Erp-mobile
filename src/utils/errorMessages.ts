@@ -10,9 +10,13 @@ const MESSAGES: Record<ApiErrorCode, string> = {
   REFRESH_TOKEN_EXPIRED: 'Sua sessao expirou. Faca login novamente.',
   INSUFFICIENT_PERMISSIONS: 'Voce nao tem permissao para esta acao.',
   RESOURCE_NOT_FOUND: 'Recurso nao encontrado.',
-  RESOURCE_CONFLICT: 'Conflito de dados. Verifique e tente novamente.',
+  RESOURCE_CONFLICT: 'Conflito de dados. Verifique se ja existe um cadastro igual.',
   RATE_LIMIT_EXCEEDED: 'Muitas tentativas. Aguarde um pouco antes de tentar de novo.',
   INTERNAL_ERROR: 'Algo deu errado no servidor. Tente novamente mais tarde.',
+  INSUFFICIENT_STOCK: 'Estoque insuficiente para realizar a saida.',
+  DOCUMENT_INVALID: 'CPF ou CNPJ invalido. Verifique os digitos e tente novamente.',
+  ORDER_NOT_EDITABLE: 'Pedido nao pode ser editado no status atual.',
+  INVALID_TRANSITION: 'Transicao de status invalida para este pedido.',
 };
 
 export function friendlyErrorMessage(error: unknown, fallback = 'Algo deu errado.'): string {
