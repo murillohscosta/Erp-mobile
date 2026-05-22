@@ -147,6 +147,7 @@ export function ProductsScreen(): JSX.Element {
         });
       } else if (selected) {
         await productService.update(selected.id, {
+          sku: fSku.trim(),
           name: fName.trim(),
           unit: fUnit.trim(),
           costPrice: parseFloat(fCostPrice) || 0,

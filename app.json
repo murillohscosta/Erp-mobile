@@ -32,10 +32,17 @@
     "plugins": [
       "expo-secure-store"
     ],
+    "runtimeVersion": {
+      "policy": "sdkVersion"
+    },
+    "updates": {
+      "url": "https://u.expo.dev/37135f0d-1efd-4d1a-9ea5-bf8df02f04f7"
+    },
     "extra": {
       "eas": {
-        "projectId": ""
+        "projectId": "37135f0d-1efd-4d1a-9ea5-bf8df02f04f7"
       }
-    }
+    },
+    "owner": "murillocosta"
   }
 }
